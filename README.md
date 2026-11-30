@@ -36,14 +36,20 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
 ![JS](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)&nbsp;
-<!-- ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=306998)&nbsp; -->
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
 
 ##
 ![LARAVEL](https://img.shields.io/badge/Laravel-F54D3A?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
 ![Insomnia](https://img.shields.io/badge/Insomnia-5849be?style=for-the-badge&logo=Insomnia&logoColor=white)&nbsp;
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
+![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
 ![Jquery](https://img.shields.io/badge/jquery-203B5B?style=for-the-badge&logo=Insomnia&logoColor=white)&nbsp;
 ![Codeigniter](https://img.shields.io/badge/Codeigniter-DE553B?style=for-the-badge&logo=codeigniter&logoColor=white)&nbsp;
+![Axum](https://img.shields.io/badge/Axum-5E4DB2?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
+![Actix Web](https://img.shields.io/badge/Actix%20Web-1E1E1E?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
+![Leptos](https://img.shields.io/badge/Leptos-EF3939?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
+![Dioxus](https://img.shields.io/badge/Dioxus-0E7CFF?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)&nbsp;
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
 ![SQLITE](https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)&nbsp;
