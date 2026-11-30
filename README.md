@@ -36,7 +36,7 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
 ![JS](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)&nbsp;
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
+![Rust](https://img.shields.io/badge/Rust-ADD8E6?style=for-the-badge&logo=rust&logoColor=black)&nbsp;
 
 ##
 ![LARAVEL](https://img.shields.io/badge/Laravel-F54D3A?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
